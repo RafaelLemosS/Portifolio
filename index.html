@@ -1,0 +1,189 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rafael Lemos</title>
+    <link rel="icon" sizes="192x192" href="https://i.ibb.co/Xk3BXF2m/content-png.png">
+    <link rel="apple-touch-icon" href="https://i.ibb.co/Xk3BXF2m/content-png.png">
+    <meta
+      name="description"
+      content="Portifólio de Rafael Lemos — Desenvolvedor / Criador de sistemas para FiveM, bots Discord e web."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="brand fade-in">
+          <div id="logo">
+            <img src="https://i.ibb.co/Xk3BXF2m/content-png.png" alt="Logo Rafael LS" style="width:56px; height:56px; border-radius:12px; object-fit:cover;">
+          </div>
+          <div>
+            <div class="brand-name">Rafael Lemos</div>
+            <div class="brand-role">
+              Desenvolvedor · FiveM · Bots Discord · Web
+            </div>
+          </div>
+        </div>
+        <nav class="fade-in fade-delay">
+          <a href="#" data-target="about">Sobre</a>
+          <a href="#" data-target="skills">Habilidades</a>
+          <a href="#" data-target="projects">Projetos</a>
+          <a href="#" data-target="contact">Contato</a>
+        </nav>
+      </header>
+
+      <main class="hero">
+        <aside class="card fade-in">
+          <div class="profile">
+            <img
+              id="profile-pic"
+              src="https://i.ibb.co/Txbqpkpz/a-cff72ab899ce81d22c4bc3a23b765385-gif.gif"
+              alt="Foto de perfil"
+            />
+            <div class="name">Rafael Lemos</div>
+            <div class="role">
+              Desenvolvedor Fullstack & Criador de Conteúdo para RP
+            </div>
+
+            <div class="contact-section">
+              <div class="contact-title">Contato</div>
+              <div class="contact-list">
+                <a href="mailto:suporte@rafaells.dev"
+                  >📧 suporte@rafaells.dev</a
+                >
+                <a href="#">💬 Discord: rafael_rg</a>
+                <a href="https://github.com/RafaelLemosS">🔗 GitHub: github.com/RafaelLemosS</a>
+              </div>
+            </div>
+
+            <div class="about-section">
+              <div class="about-title">Resumo</div>
+              <div class="about">
+                Sou desenvolvedor com experiência em servidores GTA RP (FiveM),
+                criação de bots para Discord e desenvolvimento web. Gosto de
+                sistemas eficientes, código limpo e integrações com banco de
+                dados.
+              </div>
+            </div>
+
+            <div class="actions">
+              <a class="btn btn-primary" href="#contact">Entrar em contato</a>
+              <a class="btn btn-ghost" href="#projects">Ver projetos</a>
+            </div>
+          </div>
+        </aside>
+
+        <section class="main-content">
+          <div class="card fade-in fade-delay">
+            <h3 id="about">Sobre</h3>
+            <p class="about">
+              Meu trabalho foca em criar experiências estáveis e customizadas
+              para comunidades de jogo e servidores RP. Tenho habilidades tanto
+              no backend (Node.js, MySQL) quanto no frontend (HTML/CSS/JS).
+              Também desenvolvo ferramentas administrativas e sistemas de
+              automação integrados ao Discord.
+            </p>
+          </div>
+
+          <div class="card fade-in fade-delay-2">
+            <h3 id="skills">Habilidades</h3>
+            <div class="skills">
+              <div class="skill">JavaScript</div>
+              <div class="skill">Node.js</div>
+              <div class="skill">Discord.js</div>
+              <div class="skill">Lua (FiveM)</div>
+              <div class="skill">MySQL</div>
+              <div class="skill">HTML & CSS</div>
+              <div class="skill">React (básico)</div>
+              <div class="skill">Git</div>
+            </div>
+          </div>
+
+          <div class="card fade-in" id="projects">
+            <h3>Projetos</h3>
+            <div class="projects-grid">
+              <article class="project">
+                <div class="proj-title">Sistema de Tickets (Discord)</div>
+                <div class="proj-desc">
+                  Sistema completo de tickets com integração MySQL, transcripts
+                  em HTML e suporte a modais e botões.
+                </div>
+                <div class="proj-tags">
+                  <span class="tag">Discord.js</span
+                  ><span class="tag">MySQL</span>
+                </div>
+              </article>
+
+              <article class="project">
+                <div class="proj-title">Fila Avançada (FiveM)</div>
+                <div class="proj-desc">
+                  Sistema de fila para servidores RP com priorização, integração
+                  ao Discord e persistência em DB.
+                </div>
+                <div class="proj-tags">
+                  <span class="tag">Lua</span
+                  ><span class="tag">Creative V6</span>
+                </div>
+              </article>
+
+              <article class="project">
+                <div class="proj-title">RLSAC — Anticheat</div>
+                <div class="proj-desc">
+                  Anticheat com múltiplas verificações de comportamento,
+                  integração de logs e punições automáticas.
+                </div>
+                <div class="proj-tags">
+                  <span class="tag">Segurança</span
+                  ><span class="tag">FiveM</span>
+                </div>
+              </article>
+
+              <article class="project">
+                <div class="proj-title">Whitelist Web</div>
+                <div class="proj-desc">
+                  Website de whitelist integrado com bot do Discord e base de
+                  dados para validação de cadastros.
+                </div>
+                <div class="proj-tags">
+                  <span class="tag">Web</span><span class="tag">APIs</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="card fade-in" id="contact">
+            <h3>Contato</h3>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+              <input type="text" id="name" placeholder="Seu nome" required />
+              <input type="email" id="email" placeholder="Seu email" required />
+              <textarea id="message" placeholder="Mensagem" required></textarea>
+              <div class="actions">
+                <button class="btn btn-primary" type="submit">
+                  Enviar mensagem
+                </button>
+                <button
+                  class="btn btn-ghost"
+                  type="button"
+                  onclick="downloadResume()"
+                >
+                  Baixar CV
+                </button>
+              </div>
+              <div id="form-status"></div>
+            </form>
+          </div>
+
+          <footer class="fade-in">
+            © <span id="year"></span> Rafael Lemos · Feito com ❤️
+          </footer>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
