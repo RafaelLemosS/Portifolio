@@ -49,93 +49,98 @@ header {
 }
 
 /* Layout principal */
-.hero{
-  display:grid;
-  grid-template-columns: minmax(250px, 1fr) 2fr; /* coluna esquerda flexível */
-  gap:28px;
-  align-items:start;
+.hero {
+    display: grid;
+    grid-template-columns: minmax(250px, 1fr) 2fr;
+    /* coluna esquerda flexível */
+    gap: 28px;
+    align-items: start;
 }
 
 /* Card da esquerda */
-.profile{
-  display:flex;
-  flex-direction:column;
-  gap:14px;
-  align-items:center;
-  text-align:center;
-  width:100%;
-  max-width:350px; /* não cresce além disso */
-  margin:0 auto;
+.profile {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    max-width: 350px;
+    /* não cresce além disso */
+    margin: 0 auto;
 }
 
-#profile-pic{
-  width:100%;
-  max-width:160px;
-  height:auto;
-  border-radius:20px;
-  object-fit:cover;
-  border:3px solid rgba(255,255,255,0.03);
+#profile-pic {
+    width: 100%;
+    max-width: 160px;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+    border: 3px solid rgba(255, 255, 255, 0.03);
 }
 
 /* Nome e função */
-.name{
-  font-size:clamp(20px,2vw,26px);
-  font-weight:700;
+.name {
+    font-size: clamp(20px, 2vw, 26px);
+    font-weight: 700;
 }
 
-.role{
-  font-size:clamp(14px,1.5vw,18px);
-  color:var(--muted);
+.role {
+    font-size: clamp(14px, 1.5vw, 18px);
+    color: var(--muted);
 }
 
 /* Contato e resumo */
-.contact-section, .about-section{
-  width:100%;
+.contact-section,
+.about-section {
+    width: 100%;
 }
 
-.contact-list{
-  display:flex;
-  flex-direction:column;
-  gap:8px;
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
-.contact-list a{
-  display:block;
-  text-decoration:none;
-  color:var(--muted);
-  background:transparent;
-  padding:8px 12px;
-  border-radius:10px;
-  transition:0.3s;
+.contact-list a {
+    display: block;
+    text-decoration: none;
+    color: var(--muted);
+    background: transparent;
+    padding: 8px 12px;
+    border-radius: 10px;
+    transition: 0.3s;
 }
 
-.contact-list a:hover{
-  background:var(--glass);
-  color:#fff;
+.contact-list a:hover {
+    background: var(--glass);
+    color: #fff;
 }
 
 /* Actions */
-.actions{
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-  justify-content:center;
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
 }
 
 /* Grid adaptativo para a esquerda */
-@media(max-width:1100px){
-  .hero{
-    grid-template-columns: minmax(200px, 1fr) 1fr;
-  }
+@media(max-width:1100px) {
+    .hero {
+        grid-template-columns: minmax(200px, 1fr) 1fr;
+    }
 }
 
-@media(max-width:768px){
-  .hero{
-    grid-template-columns:1fr; /* coluna única em telas pequenas */
-  }
-  .profile{
-    max-width:300px;
-  }
+@media(max-width:768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        /* coluna única em telas pequenas */
+    }
+
+    .profile {
+        max-width: 300px;
+    }
 }
 
 #logo {
@@ -364,6 +369,16 @@ textarea {
     border-radius: 10px;
     color: #e6eef8;
     width: 100%;
+}
+
+#main-infos {
+    padding: 14px;
+    border-radius: 12px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(0, 0, 0, 0.02));
+    border: 1px solid rgba(255, 255, 255, 0.02);
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Espaçamento entre as divs */
 }
 
 input::placeholder,
